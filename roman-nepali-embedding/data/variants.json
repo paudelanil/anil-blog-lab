@@ -1,0 +1,36 @@
+{
+  "description": "Roman Nepali variant groups for embedding benchmark. Each group contains Romanized spellings of the same Nepali word along with the Devanagari ground truth and the ambiguity category that dominates the variation.",
+  "categories": {
+    "chha_x_ch": "The /छ/ sound gets written as 'chha', 'xa', 'ch', or 'cha'",
+    "v_bh": "Confusion between 'v' and 'bh' for /भ/",
+    "vowel_length": "Short vs. long vowels: a/aa, i/ii, u/oo",
+    "aspirate": "Aspirated vs. unaspirated consonants: th/t, kh/k, dh/d, gh/g, ph/f",
+    "schwa_trailing_a": "Inherent schwa: dropped ('ghar') or kept ('ghara'); sometimes doubled ('mann')"
+  },
+  "groups": [
+    {"id": "g01", "devanagari": "हुन्छ",   "meaning": "is / happens",       "category": "chha_x_ch",       "variants": ["hunchha", "hunxa", "huncha", "hunch"]},
+    {"id": "g02", "devanagari": "छोरा",    "meaning": "son",                "category": "chha_x_ch",       "variants": ["chhora", "xora", "chora"]},
+    {"id": "g03", "devanagari": "छ",       "meaning": "is (copula)",        "category": "chha_x_ch",       "variants": ["chha", "xa", "cha"]},
+    {"id": "g04", "devanagari": "छिटो",    "meaning": "quickly",            "category": "chha_x_ch",       "variants": ["chhito", "xito", "chito"]},
+    {"id": "g05", "devanagari": "पुग्छ",   "meaning": "arrives",            "category": "chha_x_ch",       "variants": ["pugchha", "pugxa", "pugcha"]},
+
+    {"id": "g06", "devanagari": "भन्छ",    "meaning": "says",               "category": "v_bh",            "variants": ["bhanchha", "vanchha", "bhanxa", "vanxa"]},
+    {"id": "g07", "devanagari": "भात",     "meaning": "cooked rice",        "category": "v_bh",            "variants": ["bhaat", "bhat", "vat", "vaat"]},
+    {"id": "g08", "devanagari": "भाइ",     "meaning": "younger brother",    "category": "v_bh",            "variants": ["bhai", "bhaai", "vai", "vaai"]},
+    {"id": "g09", "devanagari": "भयो",     "meaning": "became / happened",  "category": "v_bh",            "variants": ["bhayo", "vayo", "bhyo"]},
+
+    {"id": "g10", "devanagari": "राम्रो",  "meaning": "good / nice",        "category": "vowel_length",    "variants": ["ramro", "raamro", "rammro"]},
+    {"id": "g11", "devanagari": "काम",     "meaning": "work",               "category": "vowel_length",    "variants": ["kam", "kaam", "kaamm"]},
+    {"id": "g12", "devanagari": "तिमी",    "meaning": "you (friendly)",     "category": "vowel_length",    "variants": ["timi", "timee", "timii"]},
+    {"id": "g13", "devanagari": "पानी",    "meaning": "water",              "category": "vowel_length",    "variants": ["pani", "paani", "paanee"]},
+
+    {"id": "g14", "devanagari": "त्यो",    "meaning": "that",               "category": "aspirate",        "variants": ["tyo", "thyo"]},
+    {"id": "g15", "devanagari": "खाना",    "meaning": "food",               "category": "aspirate",        "variants": ["khana", "kana", "khaana"]},
+    {"id": "g16", "devanagari": "धेरै",    "meaning": "much / many",        "category": "aspirate",        "variants": ["dherai", "derai", "dhirai"]},
+    {"id": "g17", "devanagari": "फोहोर",   "meaning": "dirty / trash",      "category": "aspirate",        "variants": ["phohor", "fohor", "phohar"]},
+
+    {"id": "g18", "devanagari": "मन",      "meaning": "heart / mind",       "category": "schwa_trailing_a","variants": ["man", "mana", "mann"]},
+    {"id": "g19", "devanagari": "कुरा",    "meaning": "thing / talk",       "category": "schwa_trailing_a","variants": ["kura", "kuraa", "koora"]},
+    {"id": "g20", "devanagari": "घर",      "meaning": "house",              "category": "schwa_trailing_a","variants": ["ghar", "ghara", "gharra"]}
+  ]
+}

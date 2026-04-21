@@ -1,0 +1,3410 @@
+{
+  "e5b": {
+    "cohesion": 0.9163688093423843,
+    "separation": 0.8065363168716431,
+    "discrimination": 0.10983249247074123,
+    "devanagari_alignment": 0.8186650001813495,
+    "retrieval_P": 0.7857142857142857,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.9109230279922486,
+      "v_bh": 0.902306467294693,
+      "vowel_length": 0.9114201068878174,
+      "aspirate": 0.9375471770763397,
+      "schwa_trailing_a": 0.9225553472836813
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.6979166666666666,
+      "v_bh": 0.6555555555555554,
+      "vowel_length": 0.7916666666666666,
+      "aspirate": 1.0,
+      "schwa_trailing_a": 0.8888888888888888
+    },
+    "cohesion_per_group": {
+      "g01": 0.9212449193000793,
+      "g02": 0.8904083371162415,
+      "g03": 0.8892335891723633,
+      "g04": 0.9019039273262024,
+      "g05": 0.9518243670463562,
+      "g06": 0.9093797206878662,
+      "g07": 0.9047815203666687,
+      "g08": 0.8734266757965088,
+      "g09": 0.9216379523277283,
+      "g10": 0.9584515690803528,
+      "g11": 0.9371042847633362,
+      "g12": 0.8751557469367981,
+      "g13": 0.8749688267707825,
+      "g14": 0.9533386826515198,
+      "g15": 0.9112055897712708,
+      "g16": 0.9323124885559082,
+      "g17": 0.9533319473266602,
+      "g18": 0.9108505845069885,
+      "g19": 0.9196789860725403,
+      "g20": 0.9371364712715149
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "hunxa",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xa",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugxa",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "vat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "vayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "raamro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "rammro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kaam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kaamm",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "timee",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "timii",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "paani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "paanee",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khaana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "fohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "mann",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "kuraa",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "koora",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "gharra",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 768,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "e5b_norm": {
+    "cohesion": 0.9718060582876206,
+    "separation": 0.8150356411933899,
+    "discrimination": 0.15677041709423067,
+    "devanagari_alignment": 0.8288023604287041,
+    "retrieval_P": 0.9576719576719576,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.9557025909423829,
+      "v_bh": 0.992255300283432,
+      "vowel_length": 1.000000223517418,
+      "aspirate": 0.950827345252037,
+      "schwa_trailing_a": 0.9617589116096497
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.8333333333333333,
+      "v_bh": 1.0,
+      "vowel_length": 1.0,
+      "aspirate": 1.0,
+      "schwa_trailing_a": 1.0
+    },
+    "cohesion_per_group": {
+      "g01": 0.9476351141929626,
+      "g02": 0.9361303448677063,
+      "g03": 0.9537001252174377,
+      "g04": 0.9548580050468445,
+      "g05": 0.9861893653869629,
+      "g06": 0.9999998211860657,
+      "g07": 0.9999999403953552,
+      "g08": 1.0000001192092896,
+      "g09": 0.9690213203430176,
+      "g10": 0.9999998211860657,
+      "g11": 1.0000001192092896,
+      "g12": 1.0000005960464478,
+      "g13": 1.0000003576278687,
+      "g14": 0.9533387422561646,
+      "g15": 0.9395759701728821,
+      "g16": 0.9323124885559082,
+      "g17": 0.9780821800231934,
+      "g18": 0.9266917705535889,
+      "g19": 1.0000001192092896,
+      "g20": 0.9585848450660706
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 768,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "e5s": {
+    "cohesion": 0.9287414878606797,
+    "separation": 0.8206112384796143,
+    "discrimination": 0.10813024938106541,
+    "devanagari_alignment": 0.8404794429975843,
+    "retrieval_P": 0.8227513227513227,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.9278083205223083,
+      "v_bh": 0.9043145775794983,
+      "vowel_length": 0.9425312578678131,
+      "aspirate": 0.9454175531864166,
+      "schwa_trailing_a": 0.9222448666890463
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.8229166666666666,
+      "v_bh": 0.5444444444444444,
+      "vowel_length": 0.9583333333333334,
+      "aspirate": 1.0,
+      "schwa_trailing_a": 0.8888888888888888
+    },
+    "cohesion_per_group": {
+      "g01": 0.944265604019165,
+      "g02": 0.907322883605957,
+      "g03": 0.9088316559791565,
+      "g04": 0.913276731967926,
+      "g05": 0.9653447270393372,
+      "g06": 0.9006823897361755,
+      "g07": 0.8946515917778015,
+      "g08": 0.9007666707038879,
+      "g09": 0.9211576581001282,
+      "g10": 0.9696008563041687,
+      "g11": 0.9518704414367676,
+      "g12": 0.9335209727287292,
+      "g13": 0.9151327610015869,
+      "g14": 0.9704530835151672,
+      "g15": 0.929208517074585,
+      "g16": 0.9272520542144775,
+      "g17": 0.9547565579414368,
+      "g18": 0.8935768604278564,
+      "g19": 0.9229461550712585,
+      "g20": 0.9502115845680237
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunxa",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xa",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "xito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugxa",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "vayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "raamro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "rammro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kaam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kaamm",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timee",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timii",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "paani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "paanee",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khaana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "fohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "mann",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kuraa",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "koora",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "gharra",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 384,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "e5s_norm": {
+    "cohesion": 0.9743940949440002,
+    "separation": 0.8251677751541138,
+    "discrimination": 0.14922631978988643,
+    "devanagari_alignment": 0.8478904659785922,
+    "retrieval_P": 0.9920634920634921,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.9660631656646729,
+      "v_bh": 0.9934534728527069,
+      "vowel_length": 0.9999999403953552,
+      "aspirate": 0.9541200399398804,
+      "schwa_trailing_a": 0.9557574192682902
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 1.0,
+      "v_bh": 1.0,
+      "vowel_length": 1.0,
+      "aspirate": 1.0,
+      "schwa_trailing_a": 0.9444444444444444
+    },
+    "cohesion_per_group": {
+      "g01": 0.9553487300872803,
+      "g02": 0.9662253260612488,
+      "g03": 0.963063657283783,
+      "g04": 0.9584977030754089,
+      "g05": 0.9871804118156433,
+      "g06": 1.0000001192092896,
+      "g07": 1.0000003576278687,
+      "g08": 0.9999997019767761,
+      "g09": 0.9738137125968933,
+      "g10": 1.0,
+      "g11": 0.9999998211860657,
+      "g12": 0.9999998211860657,
+      "g13": 1.0000001192092896,
+      "g14": 0.9704529643058777,
+      "g15": 0.9397950172424316,
+      "g16": 0.9272520542144775,
+      "g17": 0.9789801239967346,
+      "g18": 0.9068443775177002,
+      "g19": 0.9999998211860657,
+      "g20": 0.9604280591011047
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 384,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "labse": {
+    "cohesion": 0.7709689557552337,
+    "separation": 0.46450549364089966,
+    "discrimination": 0.30646346211433406,
+    "devanagari_alignment": 0.4899380836221907,
+    "retrieval_P": 0.6957671957671957,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.7972224354743958,
+      "v_bh": 0.7224400341510773,
+      "vowel_length": 0.7404906004667282,
+      "aspirate": 0.8355151861906052,
+      "schwa_trailing_a": 0.7464945514996847
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.7395833333333333,
+      "v_bh": 0.49999999999999994,
+      "vowel_length": 0.7083333333333334,
+      "aspirate": 0.9090909090909091,
+      "schwa_trailing_a": 0.6666666666666666
+    },
+    "cohesion_per_group": {
+      "g01": 0.8051512837409973,
+      "g02": 0.7481376528739929,
+      "g03": 0.6765440106391907,
+      "g04": 0.8442744612693787,
+      "g05": 0.9120047688484192,
+      "g06": 0.7892386317253113,
+      "g07": 0.6799132823944092,
+      "g08": 0.622351348400116,
+      "g09": 0.7982568740844727,
+      "g10": 0.9089029431343079,
+      "g11": 0.7057318091392517,
+      "g12": 0.7879526019096375,
+      "g13": 0.5593750476837158,
+      "g14": 0.8964883089065552,
+      "g15": 0.760619580745697,
+      "g16": 0.8114929795265198,
+      "g17": 0.8734598755836487,
+      "g18": 0.6666128039360046,
+      "g19": 0.7802857756614685,
+      "g20": 0.7925850749015808
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunxa",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xa",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "xito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugxa",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "vanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "bhanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "vanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "vaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "vaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "vayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "raamro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "rammro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 0.0
+      },
+      {
+        "text": "kaam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kaamm",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timee",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timii",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.0
+      },
+      {
+        "text": "paani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "paanee",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "khaana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "fohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.0
+      },
+      {
+        "text": "mann",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "kuraa",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "koora",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "gharra",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 768,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "labse_norm": {
+    "cohesion": 0.913815176486969,
+    "separation": 0.47712942957878113,
+    "discrimination": 0.43668574690818784,
+    "devanagari_alignment": 0.49843176111342413,
+    "retrieval_P": 0.8888888888888888,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.8845651865005493,
+      "v_bh": 0.9804554581642151,
+      "vowel_length": 1.0000001937150955,
+      "aspirate": 0.8623905032873154,
+      "schwa_trailing_a": 0.8273643255233765
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.875,
+      "v_bh": 0.9333333333333333,
+      "vowel_length": 1.0,
+      "aspirate": 0.8181818181818182,
+      "schwa_trailing_a": 0.7777777777777778
+    },
+    "cohesion_per_group": {
+      "g01": 0.8725031018257141,
+      "g02": 0.8085517287254333,
+      "g03": 0.8502704501152039,
+      "g04": 0.9203936457633972,
+      "g05": 0.971107006072998,
+      "g06": 1.0,
+      "g07": 1.0000004768371582,
+      "g08": 1.0000009536743164,
+      "g09": 0.9218204021453857,
+      "g10": 1.0000005960464478,
+      "g11": 1.000000238418579,
+      "g12": 1.0000001192092896,
+      "g13": 0.9999998211860657,
+      "g14": 0.8964883089065552,
+      "g15": 0.7918497920036316,
+      "g16": 0.8114929795265198,
+      "g17": 0.9497309327125549,
+      "g18": 0.6700024604797363,
+      "g19": 1.0000001192092896,
+      "g20": 0.8120903968811035
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 768,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "minilm": {
+    "cohesion": 0.7304232507944107,
+    "separation": 0.5845080018043518,
+    "discrimination": 0.14591524899005892,
+    "devanagari_alignment": 0.5704805775294228,
+    "retrieval_P": 0.37566137566137564,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.7799763321876526,
+      "v_bh": 0.6805545389652252,
+      "vowel_length": 0.7287625372409821,
+      "aspirate": 0.6370270550251007,
+      "schwa_trailing_a": 0.8410689433415731
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.40625,
+      "v_bh": 0.24444444444444444,
+      "vowel_length": 0.4583333333333333,
+      "aspirate": 0.22727272727272727,
+      "schwa_trailing_a": 0.6111111111111112
+    },
+    "cohesion_per_group": {
+      "g01": 0.7525357604026794,
+      "g02": 0.8185022473335266,
+      "g03": 0.7584590315818787,
+      "g04": 0.6579827666282654,
+      "g05": 0.9124018549919128,
+      "g06": 0.5386854410171509,
+      "g07": 0.6918700337409973,
+      "g08": 0.7426707148551941,
+      "g09": 0.7489919662475586,
+      "g10": 0.7916722297668457,
+      "g11": 0.8386588096618652,
+      "g12": 0.6358075737953186,
+      "g13": 0.6489115357398987,
+      "g14": 0.49404674768447876,
+      "g15": 0.5529497861862183,
+      "g16": 0.7814192175865173,
+      "g17": 0.7196924686431885,
+      "g18": 0.7793900370597839,
+      "g19": 0.8207032680511475,
+      "g20": 0.9231135249137878
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "hunxa",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 0.6666666666666666
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "xora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "xa",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "xito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugxa",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "vanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "vanxa",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vaat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "vai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "vaai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 0.3333333333333333
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "vayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 0.5
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "raamro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "rammro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 0.0
+      },
+      {
+        "text": "kaam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "kaamm",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "timee",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timii",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.0
+      },
+      {
+        "text": "paani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.0
+      },
+      {
+        "text": "paanee",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 0.5
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "khaana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "fohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.0
+      },
+      {
+        "text": "mann",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kuraa",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.0
+      },
+      {
+        "text": "koora",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "gharra",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 384,
+    "n_roman": 63,
+    "n_devanagari": 20
+  },
+  "minilm_norm": {
+    "cohesion": 0.8892069518566131,
+    "separation": 0.5896065831184387,
+    "discrimination": 0.2996003687381744,
+    "devanagari_alignment": 0.5475659512338185,
+    "retrieval_P": 0.7777777777777778,
+    "cohesion_by_category": {
+      "chha_x_ch": 0.847344183921814,
+      "v_bh": 0.9905439466238022,
+      "vowel_length": 1.0000001043081284,
+      "aspirate": 0.7224561721086502,
+      "schwa_trailing_a": 0.8984724084536234
+    },
+    "retrieval_P_by_category": {
+      "chha_x_ch": 0.625,
+      "v_bh": 1.0,
+      "vowel_length": 1.0,
+      "aspirate": 0.45454545454545453,
+      "schwa_trailing_a": 0.7777777777777778
+    },
+    "cohesion_per_group": {
+      "g01": 0.8792782425880432,
+      "g02": 0.8301289677619934,
+      "g03": 0.8359467387199402,
+      "g04": 0.7274420857429504,
+      "g05": 0.9639248847961426,
+      "g06": 1.0000001192092896,
+      "g07": 1.0,
+      "g08": 1.0,
+      "g09": 0.9621756672859192,
+      "g10": 1.0,
+      "g11": 0.9999999403953552,
+      "g12": 1.0000003576278687,
+      "g13": 1.0000001192092896,
+      "g14": 0.49404674768447876,
+      "g15": 0.6734399795532227,
+      "g16": 0.7814192175865173,
+      "g17": 0.9409187436103821,
+      "g18": 0.7583830952644348,
+      "g19": 1.0000004768371582,
+      "g20": 0.9370336532592773
+    },
+    "retrieval_per_item": [
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunchha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "huncha",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "hunch",
+        "group_id": "g01",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chhora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chora",
+        "group_id": "g02",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "cha",
+        "group_id": "g03",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chhito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.5
+      },
+      {
+        "text": "chito",
+        "group_id": "g04",
+        "category": "chha_x_ch",
+        "precision": 0.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugchha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "pugcha",
+        "group_id": "g05",
+        "category": "chha_x_ch",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhanchha",
+        "group_id": "g06",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhat",
+        "group_id": "g07",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhai",
+        "group_id": "g08",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhayo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "bhyo",
+        "group_id": "g09",
+        "category": "v_bh",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "ramro",
+        "group_id": "g10",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "kam",
+        "group_id": "g11",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "timi",
+        "group_id": "g12",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "pani",
+        "group_id": "g13",
+        "category": "vowel_length",
+        "precision": 1.0
+      },
+      {
+        "text": "tyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "thyo",
+        "group_id": "g14",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "kana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "khana",
+        "group_id": "g15",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "dherai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 0.0
+      },
+      {
+        "text": "derai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "dhirai",
+        "group_id": "g16",
+        "category": "aspirate",
+        "precision": 0.5
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohor",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "phohar",
+        "group_id": "g17",
+        "category": "aspirate",
+        "precision": 1.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "mana",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.0
+      },
+      {
+        "text": "man",
+        "group_id": "g18",
+        "category": "schwa_trailing_a",
+        "precision": 0.5
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "kura",
+        "group_id": "g19",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghar",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      },
+      {
+        "text": "ghara",
+        "group_id": "g20",
+        "category": "schwa_trailing_a",
+        "precision": 1.0
+      }
+    ],
+    "embedding_dim": 384,
+    "n_roman": 63,
+    "n_devanagari": 20
+  }
+}
